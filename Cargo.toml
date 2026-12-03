@@ -78,7 +78,7 @@ objc2-foundation = { version = "0.2.2", features = [
   "NSData",
   "NSString",
 ] }
-tray-icon = { version = "0.26", default-features = false }
+tray-icon = { version = "0.27", default-features = false }
 
 [[example]]
 name = "frame_bench"
